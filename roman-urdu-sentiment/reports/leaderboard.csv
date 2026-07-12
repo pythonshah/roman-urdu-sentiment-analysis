@@ -1,0 +1,6 @@
+Model,Test Accuracy,Test Macro-F1,Params trained,Hardware
+Naive Bayes (TF-IDF),0.6283760683760684,0.6171850357648846,N/A,CPU
+Logistic Regression (TF-IDF),0.6304273504273504,0.6226724199832973,~40K features,CPU
+Linear SVM (TF-IDF),0.627008547008547,0.6173072483394032,~40K features,CPU
+BiLSTM (Section 14),,,~2M,GPU (Colab T4)
+XLM-R base + LoRA (Section 15),,,<1% of 278M (LoRA adapters only),GPU (Colab T4)
